@@ -1,0 +1,26 @@
+{
+    "metrics": {
+        "username": "noraahmed3246-debug",
+        "total_repos": 0,
+        "total_stars": 0,
+        "top_languages": [],
+        "recent_repos": [],
+        "recent_commits": [],
+        "has_activity": false
+    },
+    "analysis": {
+        "commit_quality_score": 0,
+        "activity_level": "Low",
+        "consistency_score": 0,
+        "code_quality_score": 0,
+        "performance_score": 0,
+        "documentation_score": 0,
+        "best_practices_score": 0,
+        "top_languages": [],
+        "strengths": null,
+        "weaknesses": null,
+        "overall_github_score": 0,
+        "insights": "No GitHub activity was found for this user, resulting in a score of 0 across all evaluated metrics. This indicates a complete absence of public contributions or repositories."
+    },
+    "project_type": "individual"
+}

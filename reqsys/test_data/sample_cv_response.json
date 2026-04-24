@@ -1,0 +1,50 @@
+{
+    "name": "Nora Ahmed",
+    "email": "nora.ahmed@example.com",
+    "phone": "+20 10 1234 5678",
+    "location": "Cairo, Egypt",
+    "summary": "Junior AI & IoT Developer with foundational skills in AI, IoT, and Python, actively pursuing a Bachelor's degree in Computer Science.",
+    "education": [
+        {
+            "degree": "Bachelor of Computer Science",
+            "institution": "Faculty of Computers and Artificial Intelligence",
+            "year": "2026 (Expected)"
+        }
+    ],
+    "experience": [
+        {
+            "title": "AI & Data Intern",
+            "company": "FinTech Innovation Lab",
+            "duration": "2025",
+            "responsibilities": [
+                "Assisted in developing AI-powered chatbot features.",
+                "Worked with Python and APIs to process user queries.",
+                "Collaborated with backend developers to integrate AI services."
+            ]
+        }
+    ],
+    "technical_skills": [
+        "Python",
+        "JavaScript",
+        "C++",
+        "Machine Learning Basics",
+        "Data Analysis",
+        "Git",
+        "Docker",
+        "REST APIs",
+        "Sensors",
+        "IoT Platforms",
+        "Device Integration"
+    ],
+    "soft_skills": [
+        "Problem Solving",
+        "Teamwork",
+        "Communication"
+    ],
+    "languages": [
+        "Arabic",
+        "English"
+    ],
+    "years_of_experience": 0,
+    "education_level": "Bachelor"
+}

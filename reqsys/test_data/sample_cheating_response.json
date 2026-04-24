@@ -1,0 +1,31 @@
+{
+    "anti_cheat_enabled": true,
+    "cheating_detected": true,
+    "risk_level": "Low",
+    "project_type": "individual",
+    "total_commits": 3,
+    "flags": [
+        {
+            "type": "Suspicious Timeline",
+            "reason": "All commits on the same day — suggests last-minute bulk submission",
+            "detail": []
+        }
+    ],
+    "score_penalty": 20,
+    "original_score": 68.6,
+    "adjusted_score": 48.6,
+    "style_analysis": {
+        "style_consistent": true,
+        "suspicion_level": "None",
+        "reasons": [],
+        "insights": "The commit messages exhibit consistent style, language, and detail, typical for an initial project setup."
+    },
+    "author_analysis": {
+        "flag": false,
+        "authors": [
+            "Eslam"
+        ],
+        "reason": "Found 1 different author(s): Eslam"
+    },
+    "message": "Suspicious activity detected — 20 point penalty applied"
+}

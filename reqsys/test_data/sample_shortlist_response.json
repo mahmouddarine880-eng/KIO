@@ -1,0 +1,93 @@
+{
+    "summary": {
+        "job_id": "job_backend_001",
+        "total_applicants": 5,
+        "shortlisted_count": 4,
+        "rejected_count": 1,
+        "passing_score": 70.0,
+        "average_score": 69.37,
+        "highest_score": 91.0,
+        "lowest_score": 20.83,
+        "top_candidate_name": "Layla Ibrahim",
+        "top_candidate_score": 91.0
+    },
+    "shortlist": [
+        {
+            "rank": 1,
+            "candidate_id": "cand_005",
+            "name": "Layla Ibrahim",
+            "email": "layla@gmail.com",
+            "final_score": 91.0,
+            "recommendation": "Strong Match",
+            "matched_skills": [
+                "Python",
+                "Django",
+                "REST API",
+                "PostgreSQL"
+            ],
+            "missing_skills": [],
+            "status": "Shortlisted"
+        },
+        {
+            "rank": 2,
+            "candidate_id": "cand_001",
+            "name": "Ahmed Mohamed",
+            "email": "ahmed@gmail.com",
+            "final_score": 85.0,
+            "recommendation": "Strong Match",
+            "matched_skills": [
+                "Python",
+                "Django",
+                "REST API"
+            ],
+            "missing_skills": [
+                "AWS"
+            ],
+            "status": "Shortlisted"
+        },
+        {
+            "rank": 3,
+            "candidate_id": "cand_002",
+            "name": "Sara Ali",
+            "email": "sara@gmail.com",
+            "final_score": 78.0,
+            "recommendation": "Good Match",
+            "matched_skills": [
+                "Python",
+                "PostgreSQL"
+            ],
+            "missing_skills": [
+                "Django",
+                "AWS"
+            ],
+            "status": "Shortlisted"
+        },
+        {
+            "rank": 4,
+            "candidate_id": "cand_004",
+            "name": "Mohamed Hassan",
+            "email": "mohamed@gmail.com",
+            "final_score": 72.0,
+            "recommendation": "Good Match",
+            "matched_skills": [
+                "Python",
+                "Django"
+            ],
+            "missing_skills": [
+                "PostgreSQL",
+                "AWS"
+            ],
+            "status": "Shortlisted"
+        }
+    ],
+    "rejected": [
+        {
+            "candidate_id": "cand_003",
+            "name": "Nora Ahmed",
+            "email": "nora@gmail.com",
+            "final_score": 20.83,
+            "recommendation": "Weak Match",
+            "status": "Below Threshold"
+        }
+    ]
+}
